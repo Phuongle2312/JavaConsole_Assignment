@@ -8,7 +8,7 @@ public class Main {
 
     public static void main(String[] args){
         while(true){
-            System.out.println("\n--- MAIN DA SUA ---");
+            System.out.println("\n--- BAI TAP GIT MERGE CONFLICT  ---");
             System.out.println("1. Nhap du lieu");
             System.out.println("2. Tinh tong");
             System.out.println("3. Tim Max");
