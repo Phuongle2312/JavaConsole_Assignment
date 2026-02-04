@@ -19,13 +19,4 @@ public class Main {
             int chon = sc.nextInt();
         }
     }
-    public static void inputData() {
-        System.out.print("Nhap so luong phan tu: ");
-        int n = sc.nextInt();
-        for (int i = 0; i < n; i++) {
-            System.out.print("Nhap so thu " + (i + 1) + ": ");
-            numbers.add(sc.nextInt());
-        }
-        System.out.println("Da them thanh cong!");
-    }
 }
