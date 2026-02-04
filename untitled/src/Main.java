@@ -28,4 +28,11 @@ public class Main {
         }
         System.out.println("Da them thanh cong!");
     }
+    public static void calculateSum(){
+        int sum = 0;
+        for (int num : numbers){
+            sum += num;
+        }
+        System.out.println("Tong cac so trong danh sach: " + sum);
+    }
 }
