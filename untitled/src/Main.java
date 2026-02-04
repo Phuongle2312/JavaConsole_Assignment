@@ -8,7 +8,7 @@ public class Main {
 
     public static void main(String[] args){
         while(true){
-            System.out.println("\n--- MENU ---");
+            System.out.println("\n--- QUAN LY DIEM SINH VIEN ---");
             System.out.println("1. Nhap du lieu");
             System.out.println("2. Tinh tong");
             System.out.println("3. Tim Max");
